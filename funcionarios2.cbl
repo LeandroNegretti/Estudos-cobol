@@ -33,8 +33,9 @@
            DISPLAY "===============================".
 
            OPEN INPUT FUNCIONARIOS.
-           CLOSE FUNCIONARIOS.
            PERFORM PROCESSAR-REGISTROS.
+           CLOSE FUNCIONARIOS.
+           
            PERFORM EXIBIR-RESUMO.
            STOP RUN.
 
@@ -71,5 +72,5 @@
        EXIBIR-RESUMO.
            DISPLAY "=================================="
            DISPLAY "Resumo:".
-           DISPLAY " Totak de Homens: " TOTAL-HOMENS.
+           DISPLAY " Total de Homens: " TOTAL-HOMENS.
            DISPLAY "Total de Mulheres: " TOTAL-MULHERES.
